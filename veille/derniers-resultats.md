@@ -1,8 +1,8 @@
 # Veille nettoyage / propreté — SCROB SERVICES
 
-_Zone : Val-d'Oise (95), Oise (60), Seine-et-Marne (77), Seine-Saint-Denis (93) · Source : BOAMP open data · Mis à jour le 06/12/2026_
+_Zone : Val-d'Oise (95), Oise (60), Seine-et-Marne (77), Seine-Saint-Denis (93) · Source : BOAMP open data · Mis à jour le 07/12/2026_
 
-**17 avis ouverts** dont **2 nouveaux** depuis le dernier passage.
+**17 avis ouverts** dont **1 nouveaux** depuis le dernier passage.
 
 > 🟢 MAPA = procédure adaptée (peu de concurrence) · 🔁 = relance / marché infructueux (concurrence déjà faible)
 
@@ -14,6 +14,7 @@ _Zone : Val-d'Oise (95), Oise (60), Seine-et-Marne (77), Seine-Saint-Denis (93) 
 | [PRESTATIONS DE NETTOYAGE DES LOCAUX MUNICIPAUX](https://www.boamp.fr/pages/avis/?q=idweb:26-107735) | COMMUNE DE CHANTILLY | 60 | **08/12/2026** |
 | [Mise en propreté des locaux et espaces du Théâtre national de la Colline](https://www.boamp.fr/pages/avis/?q=idweb:26-109603) | Theatre national de la Colline | 75, 77, 78, 91, 92, 93, 94, 95 | **10/12/2026** |
 | [PRESTATIONS DE NETTOYAGE DES SITES GÉRÉS PAR LE CROUS DE VERSAILLES](https://www.boamp.fr/pages/avis/?q=idweb:26-109059) | CROUS de Versailles | 78, 75, 77, 91, 92, 93, 94, 95 | **10/12/2026** |
+| [PRESTATIONS DE NETTOYAGE DES SITES GÉRÉS PAR LE CROUS DE VERSAILLES](https://www.boamp.fr/pages/avis/?q=idweb:26-117851) | CROUS de Versailles | 78, 75, 77, 91, 92, 93, 94, 95 | **11/12/2026** |
 | [PRESTATIONS DE SERVICE POUR L'EXPLOITATION DE LA PROPRETE ET L'HYGIENE DE LA MEDIATHEQUE ET DES ARCHIVES MUNICIPALES DE …](https://www.boamp.fr/pages/avis/?q=idweb:26-115032) | Ville de MELUN | 77 | **14/12/2026** |
 | [PRESTATIONS DE NETTOYAGE DES BÂTIMENTS COMMUNAUX](https://www.boamp.fr/pages/avis/?q=idweb:26-108610) | Commune de Beaumont sur Oise | 95, 60, 75, 78, 91, 92, 93, 94 | **18/12/2026** |
 | [Marché à bons de commande - Travaux de Menuiserie et Vitrerie sur l'ensemble du patrimoine bâti de la SEMMY](https://www.boamp.fr/pages/avis/?q=idweb:26-113074) | SEMMY | 77 | **21/12/2026** |
@@ -26,4 +27,3 @@ _Zone : Val-d'Oise (95), Oise (60), Seine-et-Marne (77), Seine-Saint-Denis (93) 
 | [Propreté de la voirie (Balayage mécanique et/ou manuel de la voirie communale)](https://www.boamp.fr/pages/avis/?q=idweb:26-117462) | COMMUNE DE SOISY-SOUS-MONTMORENCY | 95 | **25/01/2027** |
 | [NETTOYAGE DES VITRERIES DANS LES BATIMENTS COMMUNAUX](https://www.boamp.fr/pages/avis/?q=idweb:26-115504) | Ville de Stains | 93 | **—** |
 | [NETTOYAGE DES VITRERIES DANS LES BATIMENTS COMMUNAUX](https://www.boamp.fr/pages/avis/?q=idweb:26-114054) | Ville de Stains | 93 | **—** |
-| [Marché de nettoyage et désinfection des bouches et grilles de ventilation mécanique contrôlée (VMC) et casiers mortuaire…](https://www.boamp.fr/pages/avis/?q=idweb:26-101967) | Centre Hospitalier d'Arras | 62, 59, 60, 80 | **—** |
