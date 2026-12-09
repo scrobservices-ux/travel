@@ -1,8 +1,8 @@
 # Veille nettoyage / propreté — SCROB SERVICES
 
-_Zone : Val-d'Oise (95), Oise (60), Seine-et-Marne (77), Seine-Saint-Denis (93) · Source : BOAMP open data · Mis à jour le 08/12/2026_
+_Zone : Val-d'Oise (95), Oise (60), Seine-et-Marne (77), Seine-Saint-Denis (93) · Source : BOAMP open data · Mis à jour le 09/12/2026_
 
-**16 avis ouverts** dont **0 nouveaux** depuis le dernier passage.
+**15 avis ouverts** dont **0 nouveaux** depuis le dernier passage.
 
 > 🟢 MAPA = procédure adaptée (peu de concurrence) · 🔁 = relance / marché infructueux (concurrence déjà faible)
 
@@ -10,7 +10,6 @@ _Zone : Val-d'Oise (95), Oise (60), Seine-et-Marne (77), Seine-Saint-Denis (93) 
 
 | Objet du marché | Acheteur | Dépt | Date limite |
 |---|---|---|---|
-| [PRESTATIONS DE NETTOYAGE DES LOCAUX MUNICIPAUX](https://www.boamp.fr/pages/avis/?q=idweb:26-107735) | COMMUNE DE CHANTILLY | 60 | **08/12/2026** |
 | [Mise en propreté des locaux et espaces du Théâtre national de la Colline](https://www.boamp.fr/pages/avis/?q=idweb:26-109603) | Theatre national de la Colline | 75, 77, 78, 91, 92, 93, 94, 95 | **10/12/2026** |
 | [PRESTATIONS DE NETTOYAGE DES SITES GÉRÉS PAR LE CROUS DE VERSAILLES](https://www.boamp.fr/pages/avis/?q=idweb:26-109059) | CROUS de Versailles | 78, 75, 77, 91, 92, 93, 94, 95 | **10/12/2026** |
 | [PRESTATIONS DE NETTOYAGE DES SITES GÉRÉS PAR LE CROUS DE VERSAILLES](https://www.boamp.fr/pages/avis/?q=idweb:26-117851) | CROUS de Versailles | 78, 75, 77, 91, 92, 93, 94, 95 | **11/12/2026** |
