@@ -1,8 +1,8 @@
 # Veille nettoyage / propreté — SCROB SERVICES
 
-_Zone : Val-d'Oise (95), Oise (60), Seine-et-Marne (77), Seine-Saint-Denis (93) · Source : BOAMP open data · Mis à jour le 17/12/2026_
+_Zone : Val-d'Oise (95), Oise (60), Seine-et-Marne (77), Seine-Saint-Denis (93) · Source : BOAMP open data · Mis à jour le 18/12/2026_
 
-**14 avis ouverts** dont **2 nouveaux** depuis le dernier passage.
+**15 avis ouverts** dont **1 nouveaux** depuis le dernier passage.
 
 > 🟢 MAPA = procédure adaptée (peu de concurrence) · 🔁 = relance / marché infructueux (concurrence déjà faible)
 
@@ -10,6 +10,7 @@ _Zone : Val-d'Oise (95), Oise (60), Seine-et-Marne (77), Seine-Saint-Denis (93) 
 
 | Objet du marché | Acheteur | Dépt | Date limite |
 |---|---|---|---|
+| [Prestation de nettoyage des locaux de la commune de Marles-en-Brie](https://www.boamp.fr/pages/avis/?q=idweb:26-122414) 🟢 MAPA | Commune de Marles-en-Brie | 77, 91, 94 | **22/01/2027** |
 | [PRESTATIONS DE NETTOYAGE DES BÂTIMENTS COMMUNAUX](https://www.boamp.fr/pages/avis/?q=idweb:26-108610) | Commune de Beaumont sur Oise | 95, 60, 75, 78, 91, 92, 93, 94 | **18/12/2026** |
 | [Marché à bons de commande - Travaux de Menuiserie et Vitrerie sur l'ensemble du patrimoine bâti de la SEMMY](https://www.boamp.fr/pages/avis/?q=idweb:26-113074) | SEMMY | 77 | **21/12/2026** |
 | [PRESTATIONS RELATIVES AU NETTOYAGE DES BUREAUX, DES LOGEMENTS ET DES PARTIES COMMUNES DES IMMEUBLES, AINSI QUE LA SORTIE…](https://www.boamp.fr/pages/avis/?q=idweb:26-110946) | CRETEIL HABITAT | 75, 77, 91, 92, 93, 94, 95 | **21/12/2026** |
