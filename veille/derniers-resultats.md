@@ -1,6 +1,6 @@
 # Veille nettoyage / propreté — SCROB SERVICES
 
-_Zone : Val-d'Oise (95), Oise (60), Seine-et-Marne (77), Seine-Saint-Denis (93) · Source : BOAMP open data · Mis à jour le 18/12/2026_
+_Zone : Val-d'Oise (95), Oise (60), Seine-et-Marne (77), Seine-Saint-Denis (93) · Source : BOAMP open data · Mis à jour le 19/12/2026_
 
 **15 avis ouverts** dont **1 nouveaux** depuis le dernier passage.
 
@@ -10,8 +10,8 @@ _Zone : Val-d'Oise (95), Oise (60), Seine-et-Marne (77), Seine-Saint-Denis (93) 
 
 | Objet du marché | Acheteur | Dépt | Date limite |
 |---|---|---|---|
+| [La présente consultation concerne : prestation de nettoyage et d'entretien des locaux communaux : - Ecole élémentaire - …](https://www.boamp.fr/pages/avis/?q=idweb:26-123207) 🟢 MAPA | VILLE DE NANTEUIL-LE-HAUDOUIN | 60 | **15/01/2027** |
 | [Prestation de nettoyage des locaux de la commune de Marles-en-Brie](https://www.boamp.fr/pages/avis/?q=idweb:26-122414) 🟢 MAPA | Commune de Marles-en-Brie | 77, 91, 94 | **22/01/2027** |
-| [PRESTATIONS DE NETTOYAGE DES BÂTIMENTS COMMUNAUX](https://www.boamp.fr/pages/avis/?q=idweb:26-108610) | Commune de Beaumont sur Oise | 95, 60, 75, 78, 91, 92, 93, 94 | **18/12/2026** |
 | [Marché à bons de commande - Travaux de Menuiserie et Vitrerie sur l'ensemble du patrimoine bâti de la SEMMY](https://www.boamp.fr/pages/avis/?q=idweb:26-113074) | SEMMY | 77 | **21/12/2026** |
 | [PRESTATIONS RELATIVES AU NETTOYAGE DES BUREAUX, DES LOGEMENTS ET DES PARTIES COMMUNES DES IMMEUBLES, AINSI QUE LA SORTIE…](https://www.boamp.fr/pages/avis/?q=idweb:26-110946) | CRETEIL HABITAT | 75, 77, 91, 92, 93, 94, 95 | **21/12/2026** |
 | [Prestations de nettoyage des locaux - lot n°3 "Nettoyage des locaux de petite enfance"](https://www.boamp.fr/pages/avis/?q=idweb:26-115046) | Commune de Montfermeil | 93 | **31/12/2026** |

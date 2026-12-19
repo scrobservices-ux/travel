@@ -1,9 +1,9 @@
-### 1 nouvel(le)s avis de nettoyage — 18/12/2026
+### 1 nouvel(le)s avis de nettoyage — 19/12/2026
 
 ## Nouveaux avis
 
 | Objet du marché | Acheteur | Dépt | Date limite |
 |---|---|---|---|
-| [Prestation de nettoyage des locaux de la commune de Marles-en-Brie](https://www.boamp.fr/pages/avis/?q=idweb:26-122414) 🟢 MAPA | Commune de Marles-en-Brie | 77, 91, 94 | **22/01/2027** |
+| [La présente consultation concerne : prestation de nettoyage et d'entretien des locaux communaux : - Ecole élémentaire - …](https://www.boamp.fr/pages/avis/?q=idweb:26-123207) 🟢 MAPA | VILLE DE NANTEUIL-LE-HAUDOUIN | 60 | **15/01/2027** |
 
 _Liste complète à jour : `veille/derniers-resultats.md`_
