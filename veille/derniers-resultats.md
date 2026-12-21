@@ -1,8 +1,8 @@
 # Veille nettoyage / propreté — SCROB SERVICES
 
-_Zone : Val-d'Oise (95), Oise (60), Seine-et-Marne (77), Seine-Saint-Denis (93) · Source : BOAMP open data · Mis à jour le 20/12/2026_
+_Zone : Val-d'Oise (95), Oise (60), Seine-et-Marne (77), Seine-Saint-Denis (93) · Source : BOAMP open data · Mis à jour le 21/12/2026_
 
-**15 avis ouverts** dont **0 nouveaux** depuis le dernier passage.
+**17 avis ouverts** dont **2 nouveaux** depuis le dernier passage.
 
 > 🟢 MAPA = procédure adaptée (peu de concurrence) · 🔁 = relance / marché infructueux (concurrence déjà faible)
 
@@ -23,5 +23,7 @@ _Zone : Val-d'Oise (95), Oise (60), Seine-et-Marne (77), Seine-Saint-Denis (93) 
 | [Prestations de nettoyage des locaux d'externat et de la zone de restauration, de plonge laverie et batterie dans des col…](https://www.boamp.fr/pages/avis/?q=idweb:26-121250) | Département de Seine-et-Marne | 77 | **22/01/2027** |
 | [Prestations de nettoyage, entretien et hygiène des bâtiments départementaux hors collèges incluant les fournitures sanit…](https://www.boamp.fr/pages/avis/?q=idweb:26-119243) | Conseil Départemental de l'Essonne | 91, 92, 93, 94, 95, 78, 77, 75 | **25/01/2027** |
 | [Propreté de la voirie (Balayage mécanique et/ou manuel de la voirie communale)](https://www.boamp.fr/pages/avis/?q=idweb:26-117462) | COMMUNE DE SOISY-SOUS-MONTMORENCY | 95 | **25/01/2027** |
+| [LOCATION ET MAINTENANCE D’ENGINS DE NETTOIEMENT SANS CHAUFFEUR POUR LES SERVICES TERRITORIAUX DE PROPRETE DE PLAINE COMM…](https://www.boamp.fr/pages/avis/?q=idweb:26-123097) | Etablissement Public Territorial Plaine Commune | 93 | **27/01/2027** |
+| [Prestation de nettoyage des locaux et de la vitrerie des bâtiments communaux](https://www.boamp.fr/pages/avis/?q=idweb:26-122858) | Commune de Vauréal | 95 | **05/02/2027** |
 | [NETTOYAGE DES VITRERIES DANS LES BATIMENTS COMMUNAUX](https://www.boamp.fr/pages/avis/?q=idweb:26-115504) | Ville de Stains | 93 | **—** |
 | [NETTOYAGE DES VITRERIES DANS LES BATIMENTS COMMUNAUX](https://www.boamp.fr/pages/avis/?q=idweb:26-114054) | Ville de Stains | 93 | **—** |
